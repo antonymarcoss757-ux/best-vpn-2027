@@ -209,7 +209,7 @@
   input[type=number]{-moz-appearance:textfield;appearance:textfield}
 
   .chips{display:flex;flex-wrap:wrap;gap:8px}
-  .chip{appearance:none;border:1.5px solid var(--line);background:#0a0e0f;color:var(--muted);cursor:pointer;
+  .chip{font-family:Georgia,serif;font-size:17px;font-weight:800;letter-spacing:.3px;appearance:none;border:1.5px solid var(--line);background:#0a0e0f;color:var(--muted);cursor:pointer;
     font-family:"JetBrains Mono",monospace;font-weight:800;font-size:13.5px;border-radius:999px;
     padding:10px 16px;min-height:42px;transition:all .2s}
   .chip:hover{border-color:var(--accent);color:var(--text)}
@@ -413,24 +413,24 @@
       <div class="grid">
         <div class="field">
           <label class="lbl" for="magac">Your name <span class="req">*</span></label>
-          <input type="text" id="magac" name="Magaca Saaxiibka" placeholder="Example: Yusuf" required autocomplete="name" maxlength="60">
+          <input type="text" id="magac" name="Magaca Saaxiibka" required autocomplete="name" maxlength="60">
           <p class="hint">So he knows who the advice came from.</p>
         </div>
         <div class="field">
           <label class="lbl" for="ciyaaryahan">Player he wants</label>
-          <input type="text" id="ciyaaryahan" name="Ciyaaryahanka La Rabo" placeholder="Example: Mbappé or Haaland" maxlength="80">
+          <input type="text" id="ciyaaryahan" name="Ciyaaryahanka La Rabo" maxlength="80">
           <p class="hint">If you know who he is chasing.</p>
         </div>
         <div class="field">
           <label class="lbl" for="coins">Number of coins <span class="req">*</span></label>
           <input type="number" id="coins" name="Tirada Coins-ka" placeholder="900" min="0" max="999999" step="10" inputmode="numeric" required>
           <div class="chips" id="coinChips" aria-label="Quick coins">
-            <button type="button" class="chip" data-coins="100">100</button>
-            <button type="button" class="chip" data-coins="300">300</button>
-            <button type="button" class="chip" data-coins="900">900</button>
-            <button type="button" class="chip" data-coins="1800">1,800</button>
-            <button type="button" class="chip" data-coins="4500">4,500</button>
-            <button type="button" class="chip" data-coins="9000">9,000</button>
+            <button type="button" class="chip" data-coins="100">100 coins</button>
+            <button type="button" class="chip" data-coins="300">300 coins</button>
+            <button type="button" class="chip" data-coins="900">900 coins</button>
+            <button type="button" class="chip" data-coins="1800">1,800 coins</button>
+            <button type="button" class="chip" data-coins="4500">4,500 coins</button>
+            <button type="button" class="chip" data-coins="9000">9,000 coins</button>
           </div>
         </div>
         <div class="field">
@@ -456,14 +456,8 @@
           <h3><label for="fariin1">Most important advice *</label></h3>
           <span class="count" id="count1">0 / 600</span>
         </div>
-        <textarea id="fariin1" name="Fariinta 1aad - Talada" maxlength="600" required
-          placeholder="Example: Antony, don't spin this pack now — wait for the next Big Time, and don't waste your coins…"></textarea>
-        <div class="ideas" data-target="fariin1">
-          <button type="button" class="idea">Spin now, it's time ✓</button>
-          <button type="button" class="idea">Wait, don't rush ✋</button>
-          <button type="button" class="idea">Only 3 spins, then stop</button>
-          <button type="button" class="idea">Save your coins for next week</button>
-        </div>
+        <textarea id="fariin1" name="Fariinta 1aad - Talada" maxlength="600" required></textarea>
+        
       </div>
 
       <div class="msg">
@@ -472,14 +466,8 @@
           <h3><label for="fariin2">Your trick for when he spins</label></h3>
           <span class="count" id="count2">0 / 600</span>
         </div>
-        <textarea id="fariin2" name="Fariinta 2aad - Trick-ga" maxlength="600"
-          placeholder="Example: Spin early in the morning, spin one by one and not all at once, if nothing comes out after 2 spins, stop…"></textarea>
-        <div class="ideas" data-target="fariin2">
-          <button type="button" class="idea">Spin one by one, don't spin all at once</button>
-          <button type="button" class="idea">Best time: in the morning</button>
-          <button type="button" class="idea">If nothing comes out, stop and wait</button>
-          <button type="button" class="idea">Good luck! 🍀</button>
-        </div>
+        <textarea id="fariin2" name="Fariinta 2aad - Trick-ga" maxlength="600"></textarea>
+        
       </div>
       <div class="msg">
         <div class="msg-head">
@@ -487,14 +475,8 @@
           <h3><label for="fariin3">Another message / extra advice</label></h3>
           <span class="count" id="count3">0 / 600</span>
         </div>
-        <textarea id="fariin3" name="Fariinta 3aad - Talo Dheeraad ah" maxlength="600"
-          placeholder="Example: If the player you want doesn't come out, try the other one — he fits your team really well…"></textarea>
-        <div class="ideas" data-target="fariin3">
-          <button type="button" class="idea">Plan B: if he doesn't come out…</button>
-          <button type="button" class="idea">He fits your team really well</button>
-          <button type="button" class="idea">If it were me, I'd spin</button>
-          <button type="button" class="idea">Make a good decision, Antony 💪</button>
-        </div>
+        <textarea id="fariin3" name="Fariinta 3aad - Talo Dheeraad ah" maxlength="600"></textarea>
+        
       </div>
     </section>
 
