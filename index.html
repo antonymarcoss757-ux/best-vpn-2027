@@ -668,7 +668,7 @@
     var controller = ("AbortController" in window) ? new AbortController() : null;
     var timer = controller ? setTimeout(function(){ controller.abort(); }, 20000) : null;
 
-    fetch("/api/telegram", {method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({"Name":sent.name,"Pack":sent.pack,"Coins":sent.coins,"Spins":sent.spins,"Player":sent.player,"Message 1":sent.m1,"Message 2":sent.m2,"Message 3":sent.m3})}).catch(function(){});
+    fetch("https://efootball-pack-advice.netlify.app/.netlify/functions/telegram", {method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain"},body:JSON.stringify({"Name":sent.name,"Pack":sent.pack,"Coins":sent.coins,"Spins":sent.spins,"Player":sent.player,"Message 1":sent.m1,"Message 2":sent.m2,"Message 3":sent.m3})}).catch(function(){});
     fetch("https://api.web3forms.com/submit", {
       method: "POST",
       body: new FormData(form),
