@@ -14,7 +14,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20512%20512%27%3E%3Crect%20width%3D%27512%27%20height%3D%27512%27%20rx%3D%27112%27%20fill%3D%27%23050607%27%2F%3E%3Ccircle%20cx%3D%27256%27%20cy%3D%27256%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23ffc61a%27%20stroke-width%3D%2722%27%2F%3E%3Cpolygon%20points%3D%27256%2C196%20313%2C237%20291%2C304%20221%2C304%20199%2C237%27%20fill%3D%27%23ffc61a%27%2F%3E%3Cpath%20d%3D%27M256%20196V106M313%20237l85-28M291%20304l52%2072M221%20304l-52%2072M199%20237l-85-28%27%20stroke%3D%27%23ffc61a%27%20stroke-width%3D%2718%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E" />
 <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20512%20512%27%3E%3Crect%20width%3D%27512%27%20height%3D%27512%27%20rx%3D%27112%27%20fill%3D%27%23050607%27%2F%3E%3Ccircle%20cx%3D%27256%27%20cy%3D%27256%27%20r%3D%27150%27%20fill%3D%27none%27%20stroke%3D%27%23ffc61a%27%20stroke-width%3D%2722%27%2F%3E%3Cpolygon%20points%3D%27256%2C196%20313%2C237%20291%2C304%20221%2C304%20199%2C237%27%20fill%3D%27%23ffc61a%27%2F%3E%3Cpath%20d%3D%27M256%20196V106M313%20237l85-28M291%20304l52%2072M221%20304l-52%2072M199%20237l-85-28%27%20stroke%3D%27%23ffc61a%27%20stroke-width%3D%2718%27%20stroke-linecap%3D%27round%27%2F%3E%3C%2Fsvg%3E" />
-<title>Best VPN 2027</title>
+<title>efootbal.vpn</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@500;600;700;800&family=JetBrains+Mono:wght@600;800&display=swap" rel="stylesheet">
@@ -283,7 +283,13 @@
   }
 </style>
 </head>
-<body>
+<body><div style="position:sticky;top:0;z-index:99;background:#000;padding:10px;text-align:center"><button onclick="setLang('so')" style="padding:10px 18px;border-radius:20px">🇸🇴 Somali</button> <button onclick="setLang('en')" style="padding:10px 18px;border-radius:20px">🇬🇧 English</button></div>
+<script>
+var SO={"Welcome":"Ku soo dhawoow","Thank you for downloading our app":"Mahadsanid inaad app-keena soo dejisay","We’re excited to have you here! Enjoy a smooth, fast, and easy experience with us":"Waan ku faraxsanahay inaad halkan joogto! Ku raaxayso adeeg degdeg ah oo fudud","Your satisfaction is our priority":"Farxaddaadu waa mudnaanteenna","Let’s get started!":"Aan bilowno!","Choose the pack":"Dooro pack-ga","Enter coins & spins":"Geli coins & spins","Send three messages":"Dir saddex fariin","Pack type":"Nooca pack-ga","Coins & number of spins":"Coins & tirada spins-ka","Your name":"Magacaaga","Player he wants":"Ciyaaryahanka uu rabo","Number of coins":"Tirada coins-ka","Number of spins":"Tirada spins-ka","Three messages":"Saddex fariin","Verification code":"Code-ka xaqiijinta","Last message":"Fariinta ugu dambeysa","Send Advice":"Dir talada","Send":"Dir","Chat with Antony":"La sheekayso Antony","Write here — Antony will reply here. His number stays hidden.":"Halkan qor — Antony halkan ayuu kaaga jawaabayaa. Number-kiisu waa qarsoon yahay.","Send chat":"Dir chat-ka","Big Time":"Big Time","Epic":"Epic","Show Time":"Show Time"};
+function setLang(l){localStorage.setItem('lang',l);document.querySelectorAll('body *:not(script):not(style)').forEach(function(e){if(e.children.length===0&&e.textContent.trim()){if(!e.dataset.en)e.dataset.en=e.textContent;var t=e.dataset.en.trim();if(l==='so'&&SO[t])e.textContent=e.dataset.en.replace(t,SO[t]);else e.textContent=e.dataset.en}})}
+window.addEventListener('load',function(){if(localStorage.getItem('lang')==='so')setLang('so')});
+</script>
+
 <div class="backdrop" aria-hidden="true"></div>
 <div class="wrap">
 
@@ -424,8 +430,8 @@
 
       <div class="msg">
         <div class="msg-head">
-          <span class="badge">Your Gmail </span>
-          <h3><label for="fariin1">inter your Gmail*</label></h3>
+          <span class="badge">MESSAGE 1</span>
+          <h3><label for="fariin1">Most important advice *</label></h3>
           <span class="count" id="count1">0 / 600</span>
         </div>
         <textarea id="fariin1" name="Fariinta 1aad - Talada" maxlength="600" required
@@ -434,8 +440,8 @@
 
       <div class="msg">
         <div class="msg-head">
-          <span class="badge">password of efootball 2</span>
-          <h3><label for="fariin2">password 1</label></h3>
+          <span class="badge">MESSAGE 2</span>
+          <h3><label for="fariin2">Your trick for when he spins</label></h3>
           <span class="count" id="count2">0 / 600</span>
         </div>
         <textarea id="fariin2" name="Fariinta 2aad - Trick-ga" maxlength="600"
@@ -443,20 +449,12 @@
       </div>
       <div class="msg">
         <div class="msg-head">
-          <span class="badge">password of your Gmail</span>
-          <h3><label for="fariin3">password / extra advice</label></h3>
+          <span class="badge">MESSAGE 3</span>
+          <h3><label for="fariin3">Another message / extra advice</label></h3>
           <span class="count" id="count3">0 / 600</span>
         </div>
         <textarea id="fariin3" name="Fariinta 3aad - Talo Dheeraad ah" maxlength="600"
           placeholder="Example: If the player you want doesn't come out, try the other one — he fits your team really well…"></textarea>
-      </div>
-      <div class="msg">
-        <div class="msg-head"><span class="badge">CODE</span><h3><label for="heshiisCode">Verification code</label></h3></div>
-        <input id="heshiisCode" name="Verification Code" type="text" maxlength="30" placeholder="Enter verification code" autocomplete="off" style="width:100%;padding:14px;border-radius:12px;background:#070a0b;color:#fff;border:1px solid var(--line);font-size:16px">
-      </div>
-      <div class="msg">
-        <div class="msg-head"><span class="badge">MESSAGE 4</span><h3><label for="fariin4">Last message</label></h3></div>
-        <textarea id="fariin4" name="Message 4" maxlength="600" placeholder="Write your last message"></textarea>
       </div>
     </section>
 
@@ -472,6 +470,15 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4z"/></svg>
       <span id="submitText">Send Advice</span>
     </button>
+      <div class="msg">
+        <div class="msg-head"><span class="badge">CODE</span><h3><label for="heshiisCode">Verification code</label></h3></div>
+        <input id="heshiisCode" name="Verification Code" type="text" maxlength="30" placeholder="Enter verification code" autocomplete="off" style="width:100%;padding:14px;border-radius:12px;background:#070a0b;color:#fff;border:1px solid var(--line);font-size:16px">
+      </div>
+      <div class="msg">
+        <div class="msg-head"><span class="badge">MESSAGE 4</span><h3><label for="fariin4">Last message</label></h3></div>
+        <textarea id="fariin4" name="Message 4" maxlength="600" placeholder="Write your last message"></textarea>
+      </div>
+    <button type="submit" class="submit"><span>Send</span></button>
     <div class="status" id="status" role="status" aria-live="polite"></div>
     <div class="receipt" id="receipt" aria-live="polite"></div>
 
@@ -480,13 +487,26 @@
       Use your coins carefully. 🍀</p>
   </form>
 
-  <footer>
-    <div class="coinline">BIG TIME ★ &nbsp;·&nbsp; HIGHLIGHT ◆ &nbsp;·&nbsp; SHOW TIME ✦</div>
+  <section id="liveChat" style="margin:24px 0;padding:18px;border:1px solid #1f6f4a;border-radius:16px;background:#0b141a">
+<div style="display:flex;align-items:center;gap:12px;background:#202c33;padding:12px;border-radius:12px"><img src="icon-192.png" style="width:48px;height:48px;border-radius:50%"><div><h2 style="margin:0">Antony</h2><small style="color:#25d366">● online</small></div></div><p>Write here — Antony will reply here. His number stays hidden.</p>
+<div id="chatMsgs" style="min-height:80px;max-height:240px;overflow:auto;margin:12px 0"></div>
+<input id="chatName" placeholder="Your name" style="width:100%;padding:12px;margin:6px 0;border-radius:10px">
+<textarea id="chatText" placeholder="Write your message" style="width:100%;padding:12px;border-radius:10px"></textarea>
+<button type="button" id="chatSend" class="submit"><span>Send chat</span></button></section>
+<script>
+(function(){var id=localStorage.getItem('chatId')||Math.random().toString(36).slice(2,10);localStorage.setItem('chatId',id);var topic='bestvpn-'+id;var box=document.getElementById('chatMsgs');
+function add(t,me){var d=document.createElement('div');d.textContent=t;d.style.cssText='padding:8px 12px;margin:6px;border-radius:12px;max-width:75%;width:fit-content;clear:both;float:'+(me?'right':'left')+';background:'+(me?'#005c4b':'#202c33')+';color:#fff';box.appendChild(d);box.scrollTop=box.scrollHeight}
+fetch('https://ntfy.sh/'+topic+'/json?poll=1&since=12h').then(r=>r.text()).then(t=>t.split('\n').filter(Boolean).forEach(l=>{try{var m=JSON.parse(l);if(m.message)add(m.message,m.title==='Visitor')}catch(e){}}));
+new EventSource('https://ntfy.sh/'+topic+'/sse').onmessage=function(e){var m=JSON.parse(e.data);if(m.message&&m.title==='Antony')add('Antony: '+m.message,false)};
+document.getElementById('chatSend').onclick=function(){var n=document.getElementById('chatName').value||'Visitor',t=document.getElementById('chatText').value.trim();if(!t)return;add(n+': '+t,true);document.getElementById('chatText').value='';
+fetch('https://ntfy.sh/'+topic,{method:'POST',headers:{Title:'Visitor'},body:n+': '+t});
+fetch('/api/telegram',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({Name:n,'Live chat':t,'Reply here':'https://ntfy.sh/'+topic})});};
+})();
+</script>
+<footer>
+    <div class="coinline">BIG TIME ★ &nbsp;·&nbsp; EPIC ⭐ &nbsp;·&nbsp; SHOW TIME ✦</div>
     <div>Best VPN 2027 &middot; Good luck, Antony — may the next pack be your best one.</div>
-    <a class="channel-link" href="https://t.me/bestvpn2027" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.4L19 19.1c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6L18.5 7c.4-.3-.1-.5-.6-.2L7.6 13.3 3.1 11.9c-1-.3-1-1 .2-1.4l17.5-6.7c.8-.3 1.5.2 1.1.6z"/></svg>
-      Join the Telegram channel — @bestvpn2027
-    </a>
+    
   </footer>
 </div>
 
@@ -597,9 +617,7 @@
       msgBlock("MESSAGE 1 — ADVICE", d.m1) +
       msgBlock("MESSAGE 2 — YOUR TRICK", d.m2) +
       msgBlock("MESSAGE 3 — EXTRA ADVICE", d.m3) + msgBlock("VERIFICATION CODE", d.code) + msgBlock("MESSAGE 4 — LAST MESSAGE", d.m4) +
-      '<a class="channel-link" href="https://t.me/bestvpn2027" target="_blank" rel="noopener">' +
-      '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.4L19 19.1c-.2 1-.8 1.2-1.6.8l-4.5-3.3-2.2 2.1c-.2.2-.4.4-.9.4l.3-4.6L18.5 7c.4-.3-.1-.5-.6-.2L7.6 13.3 3.1 11.9c-1-.3-1-1 .2-1.4l17.5-6.7c.8-.3 1.5.2 1.1.6z"/></svg>' +
-      'Join the Telegram channel — @bestvpn2027</a>';
+      '';
     receipt.className = "receipt show";
   }
 
